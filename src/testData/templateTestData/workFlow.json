@@ -1,0 +1,54 @@
+[
+  {
+    "user": "Author",
+    "action": "Creation",
+    "approvers": [
+      {
+        "role": "Author",
+        "count": 1
+      },
+      {
+        "role": "Approver",
+        "count": 1
+      },
+      {
+        "role": "Reviewer",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "user": "Reviewer",
+    "action": "Review"
+  },
+  {
+    "user": "Approver",
+    "action": "Approve"
+  },
+  {
+    "user": "Author",
+    "action": "Revision",
+    "approvers": [
+      {
+        "role": "Author",
+        "count": 1
+      },
+      {
+        "role": "Approver",
+        "count": 1
+      },
+      {
+        "role": "Reviewer",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "user": "Reviewer",
+    "action": "Review"
+  },
+  {
+    "user": "Approver",
+    "action": "Approve"
+  }
+]

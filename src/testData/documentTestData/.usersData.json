@@ -1,0 +1,50 @@
+{
+  "Author": {
+    "role": "Author",
+    "deptName": "Development QA",
+    "userName": "DMS Author",
+    "empID": 30,
+    "loginId": "dmsauthor",
+    "password": "Aizen@123"
+  },
+  "Approver": {
+    "role": "Approver",
+    "deptName": "Development QA",
+    "userName": "DMS Approver1",
+    "empID": 34,
+    "loginId": "dmsapprover1",
+    "password": "Aizen@123"
+  },
+  "Reviewer": {
+    "role": "Reviewer",
+    "deptName": "Development QA",
+    "userName": "Document Reviewer 15",
+    "empID": 7,
+    "loginId": "dmsreviewer15",
+    "password": "Aizen@123"
+  },
+  "Initiation Reviewer": {
+    "role": "Document Initiation Reviewer",
+    "deptName": "Development QA",
+    "userName": "Document Initiation Reviewer 1",
+    "empID": 24,
+    "loginId": "dmsinitiationreviewer1",
+    "password": "Aizen@123"
+  },
+  "Initiation Approver": {
+    "role": "initiation Approver",
+    "deptName": "Development QA",
+    "userName": "Document Initiation Approver 1",
+    "empID": 26,
+    "loginId": "dmsinitiationapprover1",
+    "password": "Aizen@123"
+  },
+  "Controller": {
+    "role": "Controller",
+    "deptName": "Development QA",
+    "userName": "DMS Controller1",
+    "empID": 27,
+    "loginId": "dmscontroller1",
+    "password": "Aizen@123"
+  }
+}

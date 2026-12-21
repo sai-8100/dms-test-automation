@@ -1,0 +1,59 @@
+{
+  "mainDetailsData": {
+    "ccnRequired": "Yes",
+    "documentType": "Manufacturing Instruction",
+    "privacy": "Public",
+    "privacyDepartments": ["Quality Assurance", "Development QA"],
+    "templateName": "SOP: Synthesis of Paracetamol"
+  },
+
+  "documentData": {
+    "filePath": "C:\\Users\\saikumar.boya\\Documents\\Landscape Document.docx"
+  },
+
+  "additionalDocumentData": [
+    {
+      "type": "Annexure",
+      "filepath": "C:\\Users\\saikumar.boya\\Documents\\Landscape Document.docx"
+    },
+    {
+      "type": "Format",
+      "filepath": "C:\\Users\\saikumar.boya\\Documents\\Landscape Document.docx"
+    },
+    {
+      "type": "Template",
+      "filepath": "C:\\Users\\saikumar.boya\\Documents\\Landscape Document.docx"
+    }
+  ],
+
+  "referenceDocumentMetaData": {
+    "referenceDocumentFilePaths": [
+      "C:\\Users\\saikumar.boya\\Downloads\\Landscape Document (1) (1).pdf",
+      "C:\\Users\\saikumar.boya\\Downloads\\03ca7bbc-39d8-4f76-95cc-bd850540d907.pdf"
+    ],
+
+    "referenceLinks": [
+      {
+        "tittle": "WHO GMP Guidelines",
+        "link": "https://www.who.int/teams/regulation-prequalification/regulation-and-safety/pharmaceuticals"
+      },
+      {
+        "tittle": "Internal Quality Portal",
+        "link": "https://quality.company.local"
+      }
+    ]
+  },
+
+  "trainingCopies": [
+    "C:\\Users\\saikumar.boya\\Downloads\\Landscape Document (1) (1).pdf",
+    "C:\\Users\\saikumar.boya\\Downloads\\03ca7bbc-39d8-4f76-95cc-bd850540d907.pdf"
+  ],
+  "stages": {
+    "mainDetails": false,
+    "documentCreation": false,
+    "additionalDocument": false,
+    "referenceDocument": false,
+    "usersAssignment": false,
+    "submission": false
+  }
+}

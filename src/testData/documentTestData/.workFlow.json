@@ -1,0 +1,111 @@
+[
+  {
+    "user": "Author",
+    "action": "Creation",
+    "approvers": [
+      {
+        "role": "Author",
+        "count": 1,
+        "dept": "Development QA"
+      },
+      {
+        "role": "Approver",
+        "count": 1,
+        "dept": "Development QA"
+      },
+      {
+        "role": "Reviewer",
+        "count": 1,
+        "dept": "Development QA"
+      },
+      {
+        "role": "Initiation Reviewer",
+        "count": 1
+      },
+      {
+        "role": "Initiation Approver",
+        "count": 1
+      },
+      {
+        "role": "Controller",
+        "count": 1,
+        "dept": "Development QA"
+      }
+    ]
+  },
+  {
+    "user": "Initiation Reviewer",
+    "action": "Approve"
+  },
+  {
+    "user": "Initiation Approver",
+    "action": "Approve"
+  },
+  {
+    "user": "Author",
+    "action": "Submit"
+  },
+  {
+    "user": "Reviewer",
+    "action": "Review"
+  },
+  {
+    "user": "Approver",
+    "action": "Approve"
+  },
+  {
+    "user": "Controller",
+    "action": "Active"
+  },
+  {
+    "user": "Controller",
+    "action": "Effective"
+  },
+  {
+    "user": "Author",
+    "action": "Revise",
+    "approvers": [
+      {
+        "role": "Author",
+        "count": 1,
+        "dept": "Development QA"
+      },
+      {
+        "role": "Approver",
+        "count": 1
+      },
+      {
+        "role": "Reviewer",
+        "count": 1
+      },
+      {
+        "role": "Initiation Reviewer",
+        "count": 1
+      },
+      {
+        "role": "Initiation Approver",
+        "count": 1
+      },
+      {
+        "role": "Controller",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "user": "Initiation Reviewer",
+    "action": "Approve"
+  },
+  {
+    "user": "Initiation Approver",
+    "action": "Approve"
+  },
+  {
+    "user": "Reviewer",
+    "action": "Review"
+  },
+  {
+    "user": "Approver",
+    "action": "Approve"
+  }
+]

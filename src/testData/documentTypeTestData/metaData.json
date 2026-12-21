@@ -1,0 +1,38 @@
+{
+  "documentTypeName": "",
+  "documentCode": "",
+
+  "projectCodeRequired": "Yes",
+  "trainingProcessType": "Yes",
+
+  "reviewPeriod": "2",
+
+  "headerRequired": "Yes",
+  "numberFormatRequired": "Yes",
+
+  "BUs": ["Neuland R & D Centre"],
+
+  "coverPageDesign": {
+    "name": "Coverpage",
+    "fields": ["Document Type", "Department", "Effective Date"]
+  },
+  "subsequentPageDesign": {
+    "name": "singleCell",
+    "fields": ["Document Type", "Department", "Effective Date"]
+  },
+
+  "requiredDigits": 4,
+
+  "formats": ["BUCODE", "DEPTCODE", "DOCUTYPE", "/"],
+
+  "approverRequired": "No",
+
+  "verification": "No",
+
+  "status": "",
+
+  "lastAction": {
+    "actor": "",
+    "action": ""
+  }
+}

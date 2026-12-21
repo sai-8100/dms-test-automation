@@ -1,0 +1,11 @@
+[
+  {
+    "user": "Author",
+    "action": "Creation",
+    "approvers": [
+      { "role": "Author", "count": 1 },
+      { "role": "Reviewer", "count": 1 },
+      { "role": "Approver", "count": 1 }
+    ]
+  }
+]

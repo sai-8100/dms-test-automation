@@ -1,0 +1,80 @@
+{
+  "mainDetailsData": {
+    "ccnRequired": "Yes",
+    "ccnValue": "CCN-1795001626635",
+    "documentType": "Manufacturing Instruction",
+    "documentNo": "",
+    "documentName": "Document 1795001626635",
+    "privacy": "Public",
+    "purposeOfInitiation": "New Document Creation 1795001626635",
+    "templateName": "SOP: Synthesis of Paracetamol",
+    "templateNo": "",
+    "createdDate": "",
+    "createdBy": "",
+    "effectiveDate": "NA",
+    "reviewDate": "NA",
+    "status": "in Draft",
+    "documentCreatedDept": "",
+    "authorLevel": 1,
+    "privacyDepartments": [
+      "Quality Assurance",
+      "Development QA"
+    ],
+    "version": "0.0",
+    "trainingRequired": "No",
+    "projectCodeRequired": "No",
+    "areRevisionUsersSelected": false
+  },
+  "documentData": {
+    "filePath": "C:\\Users\\saikumar.boya\\Documents\\Landscape Document.docx"
+  },
+  "additionalDocumentData": [
+    {
+      "type": "Annexure",
+      "name": "Annexure 1795001626635",
+      "filepath": "C:\\Users\\saikumar.boya\\Documents\\Landscape Document.docx"
+    },
+    {
+      "type": "Format",
+      "name": "Format 1795001626635",
+      "filepath": "C:\\Users\\saikumar.boya\\Documents\\Landscape Document.docx"
+    },
+    {
+      "type": "Template",
+      "name": "Template 1795001626635",
+      "filepath": "C:\\Users\\saikumar.boya\\Documents\\Landscape Document.docx"
+    }
+  ],
+  "referenceDocumentMetaData": {
+    "referenceDocumentFilePaths": [
+      "C:\\Users\\saikumar.boya\\Downloads\\Landscape Document (1) (1).pdf",
+      "C:\\Users\\saikumar.boya\\Downloads\\03ca7bbc-39d8-4f76-95cc-bd850540d907.pdf"
+    ],
+    "referenceLinks": [
+      {
+        "tittle": "WHO GMP Guidelines 1795001626635",
+        "link": "https://www.who.int/teams/regulation-prequalification/regulation-and-safety/pharmaceuticals"
+      },
+      {
+        "tittle": "Internal Quality Portal 1795001626635",
+        "link": "https://quality.company.local"
+      }
+    ]
+  },
+  "stages": {
+    "mainDetails": true,
+    "documentCreation": true,
+    "additionalDocument": false,
+    "referenceDocument": false,
+    "usersAssignment": false,
+    "submission": false
+  },
+  "trainingCopies": [
+    "C:\\Users\\saikumar.boya\\Downloads\\Landscape Document (1) (1).pdf",
+    "C:\\Users\\saikumar.boya\\Downloads\\03ca7bbc-39d8-4f76-95cc-bd850540d907.pdf"
+  ],
+  "lastAction": {
+    "actor": "",
+    "action": ""
+  }
+}

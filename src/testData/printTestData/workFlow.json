@@ -1,0 +1,48 @@
+[
+  {
+    "user": "Reader",
+    "action": "Initiation",
+    "approvers": [
+      { "role": "Controller", "count": 1 },
+      { "role": "Reviewer", "count": 1 },
+      { "role": "Reader", "count": 1 }
+    ]
+  },
+  {
+    "user": "Reviewer",
+    "action": "Review"
+  },
+  { "user": "Controller", "action": "Approve" },
+  { "user": "Controller", "action": "Print" },
+  {
+    "user": "Reader",
+    "action": "Accept"
+  },
+  {
+    "user": "Reader",
+    "action": "Return",
+    "returnCount": 2,
+    "appliesTo": "DR1"
+  },
+
+  {
+    "user": "Reader",
+    "action": "Return",
+    "appliesTo": "DR2"
+  },
+
+  {
+    "user": "Controller",
+    "action": "Verification Approve",
+    "appliesTo": "DR2",
+    "destruction": "Yes",
+    "daysToDestruct": 120
+  },
+  {
+    "user": "Controller",
+    "action": "Verification Approve",
+    "appliesTo": "DR1",
+    "destruction": "No"
+  },
+  { "user": "Controller", "action": "Destroy", "appliesTo": "DR2" }
+]

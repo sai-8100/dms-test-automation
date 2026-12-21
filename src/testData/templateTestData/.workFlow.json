@@ -1,0 +1,36 @@
+[
+  {
+    "user": "Author",
+    "action": "Modify",
+    "approvers": [
+      {
+        "role": "Approver",
+        "count": 1
+      },
+      {
+        "role": "Reviewer",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "user": "Reviewer",
+    "action": "Review"
+  },
+  {
+    "user": "Approver",
+    "action": "Revert"
+  },
+  {
+    "user": "Author",
+    "action": "Modify"
+  },
+  {
+    "user": "Reviewer",
+    "action": "Review"
+  },
+  {
+    "user": "Approver",
+    "action": "Approve"
+  }
+]
