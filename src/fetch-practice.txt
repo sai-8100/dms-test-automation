@@ -1,2 +1,3 @@
 Learning Git Fetch and Git Pull.
-This file was created remotely.
+This file was created remotely. 
+This content added from the local body.
