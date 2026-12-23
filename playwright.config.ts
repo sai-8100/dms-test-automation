@@ -1,6 +1,9 @@
 import { defineConfig, devices } from "@playwright/test";
 import "dotenv/config";
-import { environments, type Environments } from "../Akums Scripts/config.js";
+import {
+  environments,
+  type Environments,
+} from "../DMS Automation Scripts/config.js";
 
 /**
  * Read environment variables from file.
@@ -13,8 +16,6 @@ import { environments, type Environments } from "../Akums Scripts/config.js";
 /**
  * See https://playwright.dev/docs/test-configuration.
  */
-
-console.log(process.env.ENV);
 
 const selectedEnv = (process.env.ENV?.trim() as Environments) || "sit";
 const envConfig = environments[selectedEnv];
