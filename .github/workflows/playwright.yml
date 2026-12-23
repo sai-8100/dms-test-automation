@@ -1,21 +1,26 @@
-name: My First CI Pipeline
+name: Playwright CI
 
 on:
   push:
 
 jobs:
-  first-job:
+  playwright-tests:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Greeting
-        run: echo "Hello Sai! CI pipeline started!"
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
-      - name: Check Node.js
-        run: node --version
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24.24.0"
 
-      - name: Check npm
-        run: npm --version
+      - name: Install Dependencies
+        run: npm ci
 
-      - name: Completion
-        run: echo "My first CI pipeline completed!"
+      - name: Install Playwright Browsers
+        run: npx playwright install --with-deps
+
+      - name: Run Playwright Tests
+        run: npx playwright test -g "Document Flow"
