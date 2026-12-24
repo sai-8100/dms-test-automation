@@ -1,9 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
 import "dotenv/config";
-import {
-  environments,
-  type Environments,
-} from "../DMS Automation Scripts/config.js";
+import { environments, type Environments } from "./config.js";
 
 /**
  * Read environment variables from file.
