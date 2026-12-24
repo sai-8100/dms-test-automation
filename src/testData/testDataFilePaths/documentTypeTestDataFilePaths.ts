@@ -1,8 +1,13 @@
+import { resolveProjectPath } from "./projectPaths.js";
+
 export const DOCUMENT_TYPE_TEST_DATA_FILE_PATHS = {
-  metaData:
-    "C:\\Users\\saikumar.boya\\dms-test-automation\\src\\testData\\documentTypeTestData\\metaData.json",
-  workFlow:
-    "C:\\Users\\saikumar.boya\\dms-test-automation\\src\\testData\\documentTypeTestData\\workFlow.json",
-  usersData:
-    "C:\\Users\\saikumar.boya\\dms-test-automation\\src\\testData\\documentTypeTestData\\usersData.json",
+  metaData: resolveProjectPath(
+    "src/testData/documentTypeTestData/metaData.json",
+  ),
+  workFlow: resolveProjectPath(
+    "src/testData/documentTypeTestData/workFlow.json",
+  ),
+  usersData: resolveProjectPath(
+    "src/testData/documentTypeTestData/usersData.json",
+  ),
 };

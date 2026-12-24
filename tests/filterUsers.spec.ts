@@ -2,6 +2,7 @@ import { test } from "@playwright/test";
 import fs from "fs";
 import { SharedActions } from "../src/pages/sharedPages/sharedActionsPage.js";
 import { SharedPage } from "../src/pages/sharedPages/sharedPages.js";
+import { resolveProjectPath } from "../src/testData/testDataFilePaths/projectPaths.js";
 import type { Employee, EmployeeRole } from "../src/utils/userManager.js";
 
 test("filter users", async ({ page }) => {
@@ -9,8 +10,7 @@ test("filter users", async ({ page }) => {
   const nonAkumsUsers: Employee[] = [];
   try {
     const sharedPage = new SharedPage(page);
-    const filePath =
-      "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json";
+    const filePath = resolveProjectPath("documents/employeeDirectory.json");
     if (!fs.existsSync(filePath))
       throw new Error(`No path exists: path: ${filePath}`);
     const usersData = JSON.parse(
@@ -62,7 +62,7 @@ test("filter users", async ({ page }) => {
 
     if (akumsUsers.length > 0) {
       fs.writeFileSync(
-        "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory3.json",
+        resolveProjectPath("documents/employeeDirectory3.json"),
         JSON.stringify(akumsUsers, null, 2),
         "utf-8",
       );

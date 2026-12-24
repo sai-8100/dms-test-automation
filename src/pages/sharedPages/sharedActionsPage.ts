@@ -11,6 +11,7 @@ import { DOCUMENT_TEST_DATA_FILE_PATHS } from "../../testData/testDataFilePaths/
 
 import { DOCUMENT_TYPE_TEST_DATA_FILE_PATHS } from "../../testData/testDataFilePaths/documentTypeTestDataFilePaths.js";
 import { INTEGRATION_TEST_DATA } from "../../testData/testDataFilePaths/integrationTestDataFilePaths.js";
+import { EMPLOYEE_DIRECTORY_FILE_PATH } from "../../testData/testDataFilePaths/projectPaths.js";
 import { TEMPLATE_TEST_DATA_FILE_PATHS } from "../../testData/testDataFilePaths/templateTestDataFilePath.js";
 import { UserManager, type IWorkflowStep } from "../../utils/userManager.js";
 
@@ -333,9 +334,7 @@ export class SharedActions {
       console.error(`Received undefined as value for the bootstrap`);
     }
 
-    UserManager.unlinkAllocationState(
-      "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json",
-    );
+    UserManager.unlinkAllocationState(EMPLOYEE_DIRECTORY_FILE_PATH);
   }
 
   public static async setZoom(page: Page) {

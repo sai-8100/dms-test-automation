@@ -1,6 +1,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import lockfile from "proper-lockfile";
+import { EMPLOYEE_DIRECTORY_FILE_PATH } from "../testData/testDataFilePaths/projectPaths.js";
 import type { TWorkflowAction } from "../workflows/workflowActionTypes.js";
 
 export enum EWorkflowAction {
@@ -76,8 +77,7 @@ export interface IWorkflowStep {
 export type UserAction = "Creation" | "Review" | "Approve" | "Reassign";
 
 export class UserManager {
-  private readonly directoryFilePath =
-    "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json";
+  private readonly directoryFilePath = EMPLOYEE_DIRECTORY_FILE_PATH;
 
   private readonly allocationStateFilePath: string;
   private readonly allUsers: Employee[];
@@ -576,9 +576,7 @@ export class UserManager {
 // console.log("Modification Users");
 // console.dir(modifiedUsers, { depth: null });
 
-// UserManager.unlinkAllocationState(
-//   "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json",
-// );
+// UserManager.unlinkAllocationState(EMPLOYEE_DIRECTORY_FILE_PATH);
 
 // =============================== Reassignment ================================
 
@@ -625,6 +623,4 @@ export class UserManager {
 
 // console.log("User Returned Successfully");
 
-// UserManager.unlinkAllocationState(
-//   "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json",
-// );
+// UserManager.unlinkAllocationState(EMPLOYEE_DIRECTORY_FILE_PATH);
