@@ -334,7 +334,7 @@ export class SharedActions {
     }
 
     UserManager.unlinkAllocationState(
-      "C:\\Users\\saikumar.boya\\Akums Scripts\\documents\\employeeDirectory.json",
+      "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json",
     );
   }
 

@@ -77,7 +77,7 @@ export type UserAction = "Creation" | "Review" | "Approve" | "Reassign";
 
 export class UserManager {
   private readonly directoryFilePath =
-    "C:\\Users\\saikumar.boya\\Akums Scripts\\documents\\employeeDirectory.json";
+    "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json";
 
   private readonly allocationStateFilePath: string;
   private readonly allUsers: Employee[];
@@ -577,7 +577,7 @@ export class UserManager {
 // console.dir(modifiedUsers, { depth: null });
 
 // UserManager.unlinkAllocationState(
-//   "C:\\Users\\saikumar.boya\\Akums Scripts\\documents\\employeeDirectory.json",
+//   "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json",
 // );
 
 // =============================== Reassignment ================================
@@ -626,5 +626,5 @@ export class UserManager {
 // console.log("User Returned Successfully");
 
 // UserManager.unlinkAllocationState(
-//   "C:\\Users\\saikumar.boya\\Akums Scripts\\documents\\employeeDirectory.json",
+//   "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json",
 // );

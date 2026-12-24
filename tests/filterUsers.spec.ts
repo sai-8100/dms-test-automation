@@ -10,7 +10,7 @@ test("filter users", async ({ page }) => {
   try {
     const sharedPage = new SharedPage(page);
     const filePath =
-      "C:\\Users\\saikumar.boya\\Akums Scripts\\documents\\employeeDirectory.json";
+      "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory.json";
     if (!fs.existsSync(filePath))
       throw new Error(`No path exists: path: ${filePath}`);
     const usersData = JSON.parse(
@@ -62,7 +62,7 @@ test("filter users", async ({ page }) => {
 
     if (akumsUsers.length > 0) {
       fs.writeFileSync(
-        "C:\\Users\\saikumar.boya\\Akums Scripts\\documents\\employeeDirectory3.json",
+        "C:\\Users\\saikumar.boya\\dms-test-automation\\documents\\employeeDirectory3.json",
         JSON.stringify(akumsUsers, null, 2),
         "utf-8",
       );
