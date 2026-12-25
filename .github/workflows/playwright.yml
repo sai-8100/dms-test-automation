@@ -1,7 +1,16 @@
 name: Playwright CI
 
 on:
-  push:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Select the environment to run the tests"
+        required: true
+        default: "SIT"
+        type: choice
+        options:
+          - SIT
+          - DEV
 
 jobs:
   playwright-tests:
@@ -23,6 +32,9 @@ jobs:
         run: npx playwright install --with-deps
 
       - name: Run Playwright Tests For Print Flow
+        env:
+          ENV: ${{ github.event_name == "push" && "SIT" || inputs.environment }}
+          PASSWORD: ${{ secrets.PASSWORD }}
         run: npx playwright test -g "Document Flow"
 
       - name: Report Playwright Test Results
