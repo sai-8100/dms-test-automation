@@ -14,7 +14,7 @@ import { environments, type Environments } from "./config.js";
  * See https://playwright.dev/docs/test-configuration.
  */
 
-const selectedEnv = (process.env.ENV?.trim() as Environments) || "sit";
+const selectedEnv = (process.env.ENV?.trim() as Environments) || "SIT";
 const envConfig = environments[selectedEnv];
 
 if (!envConfig)

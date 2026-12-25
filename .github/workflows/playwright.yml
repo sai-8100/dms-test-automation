@@ -34,7 +34,7 @@ jobs:
       - name: Run Playwright Tests For Print Flow
         env:
           ENV: ${{ github.event_name == 'push' && 'SIT' || inputs.environment }}
-          PASSWORD: ${{ secrets.PASSWORD }}
+          PASSWORD: ${{ secret.PASSWORD }}
         run: npx playwright test -g "Document Flow"
 
       - name: Report Playwright Test Results
