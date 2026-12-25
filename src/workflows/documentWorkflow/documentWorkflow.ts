@@ -11,6 +11,7 @@ import {
   type IWorkflowStep,
   type UserManager,
 } from "../../utils/userManager.js";
+import { getPasswordFromEnv } from "../../utils/password.js";
 import { SharedWorkflowUtils } from "../sharedWorkflow/sharedWorkflowUtils.js";
 import {
   EDocumentWorkflowActions,
@@ -259,7 +260,7 @@ export class DocumentWorkflow {
       );
 
       const responses = await this.sharedPages.eSignPage.completeESignature({
-        password: userDetails.password,
+        password: getPasswordFromEnv(),
         submissionUrl: API_URL_PARTS.documents.initiationSubmit,
         successConfirmationUrl: API_URL_PARTS.documents.getDmsListCommon,
       });
@@ -294,7 +295,7 @@ export class DocumentWorkflow {
       );
 
       await this.sharedPages.eSignPage.completeESignature({
-        password: userDetails.password,
+        password: getPasswordFromEnv(),
         submissionUrl: API_URL_PARTS.documents.initiationSubmit,
         successConfirmationUrl: API_URL_PARTS.documents.getDmsListCommon,
       });
@@ -554,7 +555,7 @@ export class DocumentWorkflow {
     const { userDetails, workflowStep } = data;
 
     const responses = await this.sharedPages.eSignPage.completeESignature({
-      password: userDetails.password,
+      password: getPasswordFromEnv(),
       submissionUrl: API_URL_PARTS.documents.initiationSubmit,
       successConfirmationUrl: API_URL_PARTS.documents.getDmsListCommon,
     });
@@ -639,7 +640,7 @@ export class DocumentWorkflow {
       );
 
       await this.sharedPages.eSignPage.submitESign(
-        userDetails.password,
+        getPasswordFromEnv(),
         [
           API_URL_PARTS.shared.validateEsign,
           API_URL_PARTS.documents.ReviseQMSDocument,

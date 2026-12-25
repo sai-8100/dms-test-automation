@@ -25,7 +25,6 @@ export interface Employee {
   loginId: string;
   deptName: string;
   role: EmployeeRole;
-  password: string;
 }
 
 export interface IReassignmentUsersData {

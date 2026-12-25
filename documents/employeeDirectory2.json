@@ -4,95 +4,83 @@
     "deptName": "Development QA",
     "userName": "DMS Approver",
     "empID": 1,
-    "loginId": "dmsapprover",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover"
   },
   {
     "role": "Approver",
     "deptName": "Quality Control",
     "userName": "Document Approver 42",
     "empID": 8,
-    "loginId": "dmsapprover42",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover42"
   },
   {
     "role": "Document Initiation Reviewer",
     "deptName": "Development QA",
     "userName": "Document Initiation Reviewer 1",
     "empID": 2,
-    "loginId": "dmsinitiationreviewer1",
-    "password": "Aizen@123"
+    "loginId": "dmsinitiationreviewer1"
   },
   {
     "role": "initiation Approver",
     "deptName": "Development QA",
     "userName": "Document Initiation Approver 1",
     "empID": 3,
-    "loginId": "dmsinitiationapprover1",
-    "password": "Aizen@123"
+    "loginId": "dmsinitiationapprover1"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "DMS Reviewer",
     "empID": 4,
-    "loginId": "dmsreviewer",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer"
   },
   {
     "role": "Reviewer",
     "deptName": "Quality Control",
     "userName": "Document Reviewer 42",
     "empID": 7,
-    "loginId": "dmsreviewer42",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer42"
   },
   {
     "role": "Author",
     "deptName": "Development QA",
     "userName": "DMS Author",
     "empID": 5,
-    "loginId": "dmsauthor",
-    "password": "Aizen@123"
+    "loginId": "dmsauthor"
   },
   {
     "role": "Author",
     "deptName": "Development QA",
     "userName": "DMS Author 42",
     "empID": 6,
-    "loginId": "dmsauthor42",
-    "password": "Aizen@123"
+    "loginId": "dmsauthor42"
   },
   {
     "role": "Controller",
     "deptName": "Quality Control",
     "userName": "Document Controller 42",
     "empID": 42,
-    "loginId": "dmscontroller42",
-    "password": "Aizen@123"
+    "loginId": "dmscontroller42"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 18",
     "empID": 20,
-    "loginId": "dmsapprover18",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover18"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 11",
     "empID": 13,
-    "loginId": "dmsapprover11",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover11"
   },
   {
     "role": "Controller",
     "deptName": "Development QA",
     "userName": "DMS Controller3",
     "empID": 28,
-    "loginId": "dmscontroller3",
-    "password": "Aizen@123"
+    "loginId": "dmscontroller3"
   }
 ]

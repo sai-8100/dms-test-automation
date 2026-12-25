@@ -4,487 +4,426 @@
     "deptName": "Development QA",
     "userName": "GlobalAdmin One",
     "empID": 2,
-    "loginId": "gadmin1",
-    "password": "Aizen@123"
+    "loginId": "gadmin1"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 11",
     "empID": 3,
-    "loginId": "dmsreviewer11",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer11"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 12",
     "empID": 4,
-    "loginId": "dmsreviewer12",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer12"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 13",
     "empID": 5,
-    "loginId": "dmsreviewer13",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer13"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 14",
     "empID": 6,
-    "loginId": "dmsreviewer14",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer14"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 15",
     "empID": 7,
-    "loginId": "dmsreviewer15",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer15"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 16",
     "empID": 8,
-    "loginId": "dmsreviewer16",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer16"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 17",
     "empID": 9,
-    "loginId": "dmsreviewer17",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer17"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 18",
     "empID": 10,
-    "loginId": "dmsreviewer18",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer18"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 19",
     "empID": 11,
-    "loginId": "dmsreviewer19",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer19"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "Document Reviewer 20",
     "empID": 12,
-    "loginId": "dmsreviewer20",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer20"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 12",
     "empID": 14,
-    "loginId": "dmsapprover12",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover12"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 13",
     "empID": 15,
-    "loginId": "dmsapprover13",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover13"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 14",
     "empID": 16,
-    "loginId": "dmsapprover14",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover14"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 15",
     "empID": 17,
-    "loginId": "dmsapprover15",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover15"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 16",
     "empID": 18,
-    "loginId": "dmsapprover16",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover16"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 17",
     "empID": 19,
-    "loginId": "dmsapprover17",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover17"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 19",
     "empID": 21,
-    "loginId": "dmsapprover19",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover19"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "Document Approver 20",
     "empID": 22,
-    "loginId": "dmsapprover20",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover20"
   },
   {
     "role": "Initiation",
     "deptName": "Development QA",
     "userName": "Document Initiator 1",
     "empID": 23,
-    "loginId": "dmsinitiator1",
-    "password": "Aizen@123"
+    "loginId": "dmsinitiator1"
   },
   {
     "role": "Initiation Reviewer",
     "deptName": "Development QA",
     "userName": "Document Initiation Reviewer 1",
     "empID": 24,
-    "loginId": "dmsinitiationreviewer1",
-    "password": "Aizen@123"
+    "loginId": "dmsinitiationreviewer1"
   },
   {
     "role": "Initiation Approver",
     "deptName": "Development QA",
     "userName": "Document Initiation Approver 1",
     "empID": 26,
-    "loginId": "dmsinitiationapprover1",
-    "password": "Aizen@123"
+    "loginId": "dmsinitiationapprover1"
   },
   {
     "role": "Controller",
     "deptName": "Development QA",
     "userName": "DMS Controller1",
     "empID": 27,
-    "loginId": "dmscontroller1",
-    "password": "Aizen@123"
+    "loginId": "dmscontroller1"
   },
   {
     "role": "Reader",
     "deptName": "Development QA",
     "userName": "DMS Reader",
     "empID": 29,
-    "loginId": "dmsreader",
-    "password": "Aizen@123"
+    "loginId": "dmsreader"
   },
   {
     "role": "Author",
     "deptName": "Development QA",
     "userName": "DMS Author",
     "empID": 30,
-    "loginId": "dmsauthor",
-    "password": "Aizen@123"
+    "loginId": "dmsauthor"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "DMS Reviewer",
     "empID": 31,
-    "loginId": "dmsreviewer",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer"
   },
   {
     "role": "Reviewer",
     "deptName": "Development QA",
     "userName": "DMS Reviewer1",
     "empID": 32,
-    "loginId": "dmsreviewer1",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer1"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "DMS Approver",
     "empID": 33,
-    "loginId": "dmsapprover",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover"
   },
   {
     "role": "Approver",
     "deptName": "Development QA",
     "userName": "DMS Approver1",
     "empID": 34,
-    "loginId": "dmsapprover1",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover1"
   },
   {
     "role": "Gadmin",
     "deptName": "Quality Control",
     "userName": "Global Admin 41",
     "empID": 42,
-    "loginId": "gadmin41",
-    "password": "Aizen@123"
+    "loginId": "gadmin41"
   },
   {
     "role": "Gadmin",
     "deptName": "Quality Control",
     "userName": "Global Admin 42",
     "empID": 43,
-    "loginId": "gadmin42",
-    "password": "Aizen@123"
+    "loginId": "gadmin42"
   },
   {
     "role": "Gadmin",
     "deptName": "Quality Control",
     "userName": "Global Admin 43",
     "empID": 44,
-    "loginId": "gadmin43",
-    "password": "Aizen@123"
+    "loginId": "gadmin43"
   },
   {
     "role": "Gadmin",
     "deptName": "Quality Control",
     "userName": "Global Admin 44",
     "empID": 45,
-    "loginId": "gadmin44",
-    "password": "Aizen@123"
+    "loginId": "gadmin44"
   },
   {
     "role": "Gadmin",
     "deptName": "Quality Control",
     "userName": "Global Admin 45",
     "empID": 46,
-    "loginId": "gadmin45",
-    "password": "Aizen@123"
+    "loginId": "gadmin45"
   },
   {
     "role": "Admin",
     "deptName": "Quality Control",
     "userName": "Dms Admin 41",
     "empID": 52,
-    "loginId": "dmsadmin41",
-    "password": "Aizen@123"
+    "loginId": "dmsadmin41"
   },
   {
     "role": "Admin",
     "deptName": "Quality Control",
     "userName": "Dms Admin 42",
     "empID": 53,
-    "loginId": "dmsadmin42",
-    "password": "Aizen@123"
+    "loginId": "dmsadmin42"
   },
   {
     "role": "Admin",
     "deptName": "Quality Control",
     "userName": "Dms Admin 43",
     "empID": 54,
-    "loginId": "dmsadmin43",
-    "password": "Aizen@123"
+    "loginId": "dmsadmin43"
   },
   {
     "role": "Admin",
     "deptName": "Quality Control",
     "userName": "Dms Admin 44",
     "empID": 55,
-    "loginId": "dmsadmin44",
-    "password": "Aizen@123"
+    "loginId": "dmsadmin44"
   },
   {
     "role": "Admin",
     "deptName": "Quality Control",
     "userName": "Dms Admin 45",
     "empID": 56,
-    "loginId": "dmsadmin45",
-    "password": "Aizen@123"
+    "loginId": "dmsadmin45"
   },
   {
     "role": "Author",
     "deptName": "Quality Control",
     "userName": "DMS Author 41",
     "empID": 62,
-    "loginId": "dmsauthor41",
-    "password": "Aizen@123"
+    "loginId": "dmsauthor41"
   },
   {
     "role": "Author",
     "deptName": "Quality Control",
     "userName": "DMS Author 42",
     "empID": 63,
-    "loginId": "dmsauthor42",
-    "password": "Aizen@123"
+    "loginId": "dmsauthor42"
   },
   {
     "role": "Author",
     "deptName": "Quality Control",
     "userName": "DMS Author 43",
     "empID": 64,
-    "loginId": "dmsauthor43",
-    "password": "Aizen@123"
+    "loginId": "dmsauthor43"
   },
   {
     "role": "Author",
     "deptName": "Quality Control",
     "userName": "DMS Author 44",
     "empID": 65,
-    "loginId": "dmsauthor44",
-    "password": "Aizen@123"
+    "loginId": "dmsauthor44"
   },
   {
     "role": "Author",
     "deptName": "Quality Control",
     "userName": "DMS Author 45",
     "empID": 66,
-    "loginId": "dmsauthor45",
-    "password": "Aizen@123"
+    "loginId": "dmsauthor45"
   },
   {
     "role": "Reviewer",
     "deptName": "Quality Control",
     "userName": "Document Reviewer 41",
     "empID": 72,
-    "loginId": "dmsreviewer41",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer41"
   },
   {
     "role": "Reviewer",
     "deptName": "Quality Control",
     "userName": "Document Reviewer 42",
     "empID": 73,
-    "loginId": "dmsreviewer42",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer42"
   },
   {
     "role": "Reviewer",
     "deptName": "Quality Control",
     "userName": "Document Reviewer 43",
     "empID": 74,
-    "loginId": "dmsreviewer43",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer43"
   },
   {
     "role": "Reviewer",
     "deptName": "Quality Control",
     "userName": "Document Reviewer 44",
     "empID": 75,
-    "loginId": "dmsreviewer44",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer44"
   },
   {
     "role": "Reviewer",
     "deptName": "Quality Control",
     "userName": "Document Reviewer 45",
     "empID": 76,
-    "loginId": "dmsreviewer45",
-    "password": "Aizen@123"
+    "loginId": "dmsreviewer45"
   },
   {
     "role": "Approver",
     "deptName": "Quality Control",
     "userName": "Document Approver 41",
     "empID": 82,
-    "loginId": "dmsapprover41",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover41"
   },
   {
     "role": "Approver",
     "deptName": "Quality Control",
     "userName": "Document Approver 42",
     "empID": 83,
-    "loginId": "dmsapprover42",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover42"
   },
   {
     "role": "Approver",
     "deptName": "Quality Control",
     "userName": "Document Approver 43",
     "empID": 84,
-    "loginId": "dmsapprover43",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover43"
   },
   {
     "role": "Approver",
     "deptName": "Quality Control",
     "userName": "Document Approver 44",
     "empID": 85,
-    "loginId": "dmsapprover44",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover44"
   },
   {
     "role": "Approver",
     "deptName": "Quality Control",
     "userName": "Document Approver 45",
     "empID": 86,
-    "loginId": "dmsapprover45",
-    "password": "Aizen@123"
+    "loginId": "dmsapprover45"
   },
   {
     "role": "Controller",
     "deptName": "Quality Control",
     "userName": "DMS Controller 41",
     "empID": 93,
-    "loginId": "dmscontroller41",
-    "password": "Aizen@123"
+    "loginId": "dmscontroller41"
   },
   {
     "role": "Controller",
     "deptName": "Quality Control",
     "userName": "DMS Controller 42",
     "empID": 94,
-    "loginId": "dmscontroller42",
-    "password": "Aizen@123"
+    "loginId": "dmscontroller42"
   },
   {
     "role": "Controller",
     "deptName": "Quality Control",
     "userName": "DMS Controller 43",
     "empID": 95,
-    "loginId": "dmscontroller43",
-    "password": "Aizen@123"
+    "loginId": "dmscontroller43"
   },
   {
     "role": "Controller",
     "deptName": "Quality Control",
     "userName": "DMS Controller 44",
     "empID": 96,
-    "loginId": "dmscontroller44",
-    "password": "Aizen@123"
+    "loginId": "dmscontroller44"
   },
   {
     "role": "Controller",
     "deptName": "Quality Control",
     "userName": "DMS Controller 45",
     "empID": 97,
-    "loginId": "dmscontroller45",
-    "password": "Aizen@123"
+    "loginId": "dmscontroller45"
   },
   {
     "role": "Reader",
     "deptName": "Quality Control",
     "userName": "DMS Reader 41",
     "empID": 103,
-    "loginId": "dmsreader41",
-    "password": "Aizen@123"
+    "loginId": "dmsreader41"
   },
   {
     "role": "Reader",
     "deptName": "Quality Control",
     "userName": "DMS Reader 42",
     "empID": 104,
-    "loginId": "dmsreader42",
-    "password": "Aizen@123"
+    "loginId": "dmsreader42"
   }
 ]

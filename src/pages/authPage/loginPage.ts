@@ -1,5 +1,6 @@
 import type { Locator, Page } from "@playwright/test";
 import type { Employee } from "../../utils/userManager.js";
+import { getPasswordFromEnv } from "../../utils/password.js";
 import { API_URL_PARTS } from "../apiUrlParts.js";
 import { BasePage } from "../basePage/basePage.js";
 
@@ -72,7 +73,7 @@ export class LoginPage extends BasePage {
   }
 
   async submitLoginRequest(userDetails: Employee) {
-    const { loginId, password, userName } = userDetails;
+    const { loginId, userName } = userDetails;
 
     const switchToLocalSignButton = this.page.getByRole("button", {
       name: "Sign in with username and",
@@ -82,7 +83,7 @@ export class LoginPage extends BasePage {
     await this.click(switchToLocalSignButton);
 
     await this.enterUserName(loginId);
-    await this.enterPassword(password);
+    await this.enterPassword(getPasswordFromEnv());
 
     const loginRes = await this.performAndWaitForResponses({
       action: () => this.clickSignIn(),

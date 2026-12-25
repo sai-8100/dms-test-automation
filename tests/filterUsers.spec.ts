@@ -26,14 +26,13 @@ test("filter users", async ({ page }) => {
         userName: "GAdmin four",
         empID: 35,
         loginId: "gadmin4",
-        password: "Aizen@123",
       },
     ];
     let count = 0;
     for (const user of usersData) {
       console.log("=================================================");
       console.log("count: ", count++);
-      console.log("Login Id: ", user.loginId, "Password: ", user.password);
+      console.log("Login Id: ", user.loginId);
       console.log("=================================================");
 
       // const reqWait = page.waitForRequest((req) => req.url().includes(""));

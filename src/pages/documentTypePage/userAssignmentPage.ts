@@ -8,7 +8,6 @@ export interface UserAssignmentData {
   approvers?: Employee[];
   comments: string;
   approvalRequired: "Yes" | "No";
-  password: string;
 }
 
 export class UserAssignmentPage extends BasePage {
@@ -176,7 +175,7 @@ export class UserAssignmentPage extends BasePage {
     await this.submit();
   }
 
-  async submitWithoutApproval(data: { comment: string; password: string }) {
+  async submitWithoutApproval(data: { comment: string }) {
     await this.selectDropdownOption(this.approverRequiredDropdown, ["No"]);
     await this.enterComments(data.comment);
     await this.submit();

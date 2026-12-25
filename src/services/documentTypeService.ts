@@ -99,7 +99,6 @@ export class DocumentTypeService {
     } else {
       await this.userAssignmentPage.submitWithoutApproval({
         comment: data.comments,
-        password: data.password,
       });
     }
   }

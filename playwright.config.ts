@@ -17,8 +17,6 @@ import { environments, type Environments } from "./config.js";
 const selectedEnv = (process.env.ENV?.trim() as Environments) || "sit";
 const envConfig = environments[selectedEnv];
 
-console.log(envConfig);
-
 if (!envConfig)
   throw new Error(`No ENV url found, the received ENV: ${selectedEnv}`);
 
@@ -39,7 +37,7 @@ export default defineConfig({
   /* Timeout for the expect statements */
 
   expect: {
-    timeout: 20_000,
+    timeout: 15_000,
   },
 
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */

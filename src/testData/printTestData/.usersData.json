@@ -4,23 +4,20 @@
     "deptName": "Quality Control",
     "userName": "DMS Controller 44",
     "empID": 96,
-    "loginId": "dmscontroller44",
-    "password": "Aizen@123"
+    "loginId": "dmscontroller44"
   },
   "Reviewer": {
     "role": "Reviewer",
-    "deptName": "Quality Control",
-    "userName": "Document Reviewer 41",
-    "empID": 72,
-    "loginId": "dmsreviewer41",
-    "password": "Aizen@123"
+    "deptName": "Development QA",
+    "userName": "DMS Reviewer1",
+    "empID": 32,
+    "loginId": "dmsreviewer1"
   },
   "Reader": {
     "role": "Reader",
     "deptName": "Quality Control",
-    "userName": "DMS Reader 42",
-    "empID": 104,
-    "loginId": "dmsreader42",
-    "password": "Aizen@123"
+    "userName": "DMS Reader 41",
+    "empID": 103,
+    "loginId": "dmsreader41"
   }
 }

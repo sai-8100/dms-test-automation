@@ -11,6 +11,7 @@ import {
   type Employee,
   type IWorkflowStep,
 } from "../utils/userManager.js";
+import { getPasswordFromEnv } from "../utils/password.js";
 import {
   EPrintWorkflowActions,
   type IPrintMetaData,
@@ -97,7 +98,7 @@ export class PrintServie {
     if (workflowStep.appliesTo === EPrintWorkflowActions.ADDITIONAL_COPY) {
       await this.printActions.printAdditionalCopy();
     } else {
-      await this.sharedPages.eSignPage.eSign_(userDetails.password, false);
+      await this.sharedPages.eSignPage.eSign_(getPasswordFromEnv(), false);
     }
 
     const popup = await popupPromise;
@@ -199,7 +200,7 @@ export class PrintServie {
   }
 
   async eSign(userDetails: Employee) {
-    await this.sharedPages.eSignPage.eSign_(userDetails.password);
+    await this.sharedPages.eSignPage.eSign_(getPasswordFromEnv());
     await SharedActions.waitForTableContent(this.page);
   }
 

@@ -5,6 +5,7 @@ import { SharedPage } from "../pages/sharedPages/sharedPages.js";
 import { TemplateApprovalPage } from "../pages/templatePages/approvalPage.js";
 import { TemplateCreationPage } from "../pages/templatePages/creationPage.js";
 import type { Employee, IWorkflowStep } from "../utils/userManager.js";
+import { getPasswordFromEnv } from "../utils/password.js";
 import {
   ETemplateActions,
   type ITemplateMetaData,
@@ -101,7 +102,7 @@ export class TemplateService {
   async eSign(userDetails: Employee, action?: TWorkflowAction) {
     if (action === ETemplateActions.REVISION) {
       this.sharedPages.eSignPage.completeESignature({
-        password: userDetails.password,
+        password: getPasswordFromEnv(),
         submissionUrl: [
           API_URL_PARTS.template.ReviseTemplate,
           API_URL_PARTS.template.GetFormJsonForWorkflow,
@@ -109,7 +110,7 @@ export class TemplateService {
       });
     } else {
       await this.sharedPages.eSignPage.completeESignature({
-        password: userDetails.password,
+        password: getPasswordFromEnv(),
         submissionUrl: API_URL_PARTS.template.DocumentTemplateSubmitWithFile,
         successConfirmationUrl: API_URL_PARTS.template.GetTemplateMaster,
       });

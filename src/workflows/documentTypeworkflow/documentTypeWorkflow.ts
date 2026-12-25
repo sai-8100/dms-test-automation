@@ -8,6 +8,7 @@ import {
   type IWorkflowStep,
   type UserManager,
 } from "../../utils/userManager.js";
+import { getPasswordFromEnv } from "../../utils/password.js";
 
 import { API_URL_PARTS } from "../../pages/apiUrlParts.js";
 import {
@@ -141,7 +142,6 @@ export class DocumentTypeWrokflow {
         userDetails.userName,
         workflowStep.action as EDocumentTypeWorkflowActions,
       ),
-      password: userDetails.password,
       approvalRequired: this.config.metaData.approverRequired,
     });
 
@@ -226,7 +226,6 @@ export class DocumentTypeWrokflow {
         } else {
           await this.service.userAssignmentPage.submitWithoutApproval({
             comment,
-            password: userDetails.password,
           });
         }
 
@@ -248,7 +247,7 @@ export class DocumentTypeWrokflow {
     workflowStep: IWorkflowStep,
   ) {
     await this.sharedPage.eSignPage.completeESignature({
-      password: userDetails.password,
+      password: getPasswordFromEnv(),
       submissionUrl: API_URL_PARTS.documentTypes.submit,
       successConfirmationUrl: API_URL_PARTS.documentTypes.getDmsListCommon,
     });
