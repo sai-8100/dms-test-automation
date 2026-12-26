@@ -19,5 +19,4 @@ jobs:
       environment: ${{ inputs.environment }}
       test-filter: "Document Flow"
 
-    secrets:
-      PASSWORD: ${{ secrets.PASSWORD }}
+    secrets: inherit
