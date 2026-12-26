@@ -13,9 +13,8 @@ on:
           - DEV
 
 jobs:
-  playwright-tests:
-    execute-tests:
+  execute-tests:
     uses: ./.github/workflows/resuablePlaywright.yml
     with:
-      environment: ${{ github.event_name == 'push' && 'SIT' || inputs.environment }}
+      environment: ${{ inputs.environment }}
       test-filter: "Document Flow"
